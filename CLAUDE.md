@@ -5,7 +5,7 @@ Folder name says "Ride share Tool", but the contents are a **Windows desktop che
 **The current app is the Electron app in `electron/`.** The root `checklist.pyw` (Python/tkinter) is the legacy version it was ported from; it still works and reads the same data, but new work goes into `electron/`.
 
 ## Repo
-- Public GitHub repo: https://github.com/DanielLeon2143/ride-share-checklist (branch `main`). Build output, `node_modules`, `__pycache__` are git-ignored. Commit/push only when asked.
+- Public GitHub repo: https://github.com/DanielLeon2143/ride-share-checklist (branch `main`). Releases: zip `electron/dist/Checklist-win32-x64` as `Checklist-v<version>-win-x64.zip` and `gh release create v<version>` (version from `electron/package.json`). v2.0.0 released. Build output, `node_modules`, `__pycache__` are git-ignored. Commit/push only when asked.
 
 ## Run / build (`electron/`)
 - Dev: `npm start` (or double-click `Start.vbs`, no console).
@@ -20,6 +20,7 @@ Folder name says "Ride share Tool", but the contents are a **Windows desktop che
 - `speech.js` â€” voice engines (Windows PowerShell listener, Whisper worker), Whisper installer/remover, mic list.
 - `listen.ps1` â€” System.Speech listener (run via `-EncodedCommand`). `worker.py` â€” Whisper worker (copied to the whisper folder at runtime because Python can't read inside app.asar).
 - `index.html`, `styles.css`, `renderer.js` (all UI), `match.js` (speech â†’ item matching).
+- `assets/icon.ico` (multi-size; ≤40px frames are a simplified blue check, ≥48px a dark rounded square with 3 checklist rows) + `assets/icon.png` — used by packager (`build.js icon`) and `BrowserWindow.icon`.
 - `build.js`, `Start.vbs`, `.gitignore`.
 
 ## Features

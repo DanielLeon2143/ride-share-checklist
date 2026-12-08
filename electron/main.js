@@ -43,6 +43,7 @@ function createWindow() {
     fullscreenable: false,
     backgroundColor: '#191919',
     title: 'Checklist',
+    icon: path.join(__dirname, 'assets', 'icon.ico'),
     show: false,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),

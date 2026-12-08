@@ -9,6 +9,7 @@ packager({
   out: 'dist',
   overwrite: true,
   asar: true,
+  icon: 'assets/icon.ico',
   ignore: [/^\/dist/, /^\/\.git/, /^\/Start\.vbs$/, /^\/build\.js$/],
 }).then(([out]) => console.log('Built:', out))
   .catch(e => { console.error(e); process.exit(1); });
