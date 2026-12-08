@@ -1,0 +1,19 @@
+{
+  "name": "checklist",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Frameless checklist with tabs, columns and voice inspection",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "node build.js"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.4.4",
+    "electron": "^33.4.11"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  },
+  "productName": "Checklist"
+}
