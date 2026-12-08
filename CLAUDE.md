@@ -4,6 +4,9 @@ Folder name says "Ride share Tool", but the contents are a **Windows desktop che
 
 **The current app is the Electron app in `electron/`.** The root `checklist.pyw` (Python/tkinter) is the legacy version it was ported from; it still works and reads the same data, but new work goes into `electron/`.
 
+## Repo
+- Public GitHub repo: https://github.com/DanielLeon2143/ride-share-checklist (branch `main`). Build output, `node_modules`, `__pycache__` are git-ignored. Commit/push only when asked.
+
 ## Run / build (`electron/`)
 - Dev: `npm start` (or double-click `Start.vbs`, no console).
 - Build: `npm run dist` â†’ `electron\dist\Checklist-win32-x64\Checklist.exe` (portable folder, @electron/packager, asar). Close a running `Checklist.exe` first.
